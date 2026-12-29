@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="mVb-Af12UwKduZp4khhH">
+    <mxGraphModel dx="858" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=30;horizontalStack=0;html=1;fontStyle=1;fontSize=14;" value="Учет материальных ценностей" vertex="1">
+          <mxGeometry height="680" width="740" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" parent="pool" style="swimlane;html=1;startSize=30;horizontal=0;fontStyle=1;fontSize=12;" value="Бухгалтерия" vertex="1">
+          <mxGeometry height="310" width="740" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="lane1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="Начало" vertex="1">
+          <mxGeometry height="40" width="100" x="60" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="doc_in" parent="lane1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document;whiteSpace=wrap;" value="Сопроводительные&#xa;документы" vertex="1">
+          <mxGeometry height="70" width="110" x="55" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="proc1" parent="lane1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Проверка документов&#xa;на поступающую&#xa;продукцию" vertex="1">
+          <mxGeometry height="60" width="140" x="210" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="db1" parent="lane1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Журнал (БД)&#xa;поступивших&#xa;материалов" vertex="1">
+          <mxGeometry height="70" width="110" x="225" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5" parent="lane1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Прием и учет&#xa;регистрационной&#xa;карточки" vertex="1">
+          <mxGeometry height="60" width="140" x="540" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="lane1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="Конец" vertex="1">
+          <mxGeometry height="40" width="100" x="560" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="lane1" source="start" target="doc_in">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="lane1" source="doc_in" target="proc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="lane1" source="proc1" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="db1" value="Запись">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="lane1" source="proc5" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="pool" style="swimlane;html=1;startSize=30;horizontal=0;fontStyle=1;fontSize=12;" value="Склад" vertex="1">
+          <mxGeometry height="340" width="740" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="proc2" parent="lane2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Прием продукции и&#xa;сопроводительных&#xa;документов" vertex="1">
+          <mxGeometry height="60" width="140" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="proc3" parent="lane2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Фиксация наименования,&#xa;даты, места и срока&#xa;хранения МЦ" vertex="1">
+          <mxGeometry height="60" width="160" x="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="db2" parent="lane2" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Журнал (БД)&#xa;поступлений&#xa;склада" vertex="1">
+          <mxGeometry height="70" width="100" x="280" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="proc4" parent="lane2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Составление&#xa;регистрационной&#xa;карточки" vertex="1">
+          <mxGeometry height="60" width="140" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="doc_out" parent="lane2" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document;whiteSpace=wrap;" value="Регистрационная&#xa;карточка" vertex="1">
+          <mxGeometry height="60" width="100" x="560" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="lane2" source="proc2" target="proc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="lane2" source="proc3" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="db2" value="Запись">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="lane2" source="proc3" target="proc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="lane2" source="proc4" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="doc_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="pool" source="proc1" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="proc2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="130" />
+              <mxPoint x="390" y="320" />
+              <mxPoint x="130" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="pool" source="doc_out" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="proc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
